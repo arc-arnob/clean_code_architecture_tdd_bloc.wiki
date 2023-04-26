@@ -1,6 +1,7 @@
 Welcome to the clean_code_architecture_tdd_bloc wiki!
 
-`Stream<int> boatStream() async* { // async generator function
+```
+Stream<int> boatStream() async* { // async generator function
   for(int i = 1; i <=10; i++){
   print("Sent: " + i.toString());
   await Future.delayed(Duration(seconds: 2)); // await helps waiting
@@ -15,4 +16,5 @@ void main(List<String> args) async {
   stream.listen((recievedData){
     print("Got: " + recievedData.toString());
   });
-}`
+}
+```
